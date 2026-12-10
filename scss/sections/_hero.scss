@@ -1,0 +1,54 @@
+// =========================================
+// Секція 2: Перший екран (scss/sections/_hero.scss)
+// =========================================
+
+@use '../abstracts' as abs;
+
+.hero {
+  @include abs.section-spacing(clamp(2.5rem, 8vw, 7.5rem), clamp(3.5rem, 10vw, 8.75rem));
+  background-color: var(--color-bg-secondary);
+
+  &__content {
+    max-width: abs.$content-max-width;
+  }
+
+  &__title {
+    margin: 0 0 clamp(1.5rem, 4vw, 2.8125rem);
+    font-size: var(--font-size-h1);
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--color-text-primary);
+  }
+
+  &__description {
+    margin: 0 0 clamp(2rem, 5vw, 3.4375rem);
+  }
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 14.0625rem;
+  min-height: 3.75rem;
+  padding: 1rem 1.5rem;
+  font-family: inherit;
+  font-size: var(--font-size-base);
+  letter-spacing: abs.$nav-letter-spacing;
+  text-align: center;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: background-color var(--transition-base), transform var(--transition-base);
+
+  &--primary {
+    color: var(--color-text-inverse);
+    background-color: var(--color-accent);
+
+    &:hover {
+      background-color: var(--color-accent-hover);
+      transform: translateY(-2px);
+    }
+  }
+}

@@ -1,0 +1,16 @@
+// =========================================
+// SCSS-міксини (scss/abstracts/_mixins.scss)
+// =========================================
+
+@use 'variables' as vars;
+
+@mixin section-spacing($top, $bottom) {
+  padding-top: $top;
+  padding-bottom: $bottom;
+}
+
+@mixin tablet {
+  @media (min-width: vars.$tablet-breakpoint) {
+    @content;
+  }
+}

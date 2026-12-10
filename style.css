@@ -1,0 +1,235 @@
+/* =========================================
+   1. Дизайн-токени (CSS Custom Properties)
+   ========================================= */
+:root {
+  /* Кольори */
+  --color-bg-main: #ffffff;
+  --color-bg-secondary: #eeeff1;
+  --color-accent: #34547a;
+  --color-accent-hover: #253d59;
+  --color-text-primary: #000000;
+  --color-text-secondary: #727272;
+  --color-text-inverse: #ffffff;
+
+  /* Типографіка */
+  --font-family-base: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-size-base: 1rem;
+  --font-size-h1: clamp(2rem, 5vw, 3rem);
+  --font-size-h2: clamp(1.5rem, 3.5vw, 2rem);
+  --font-size-h3: 1.3125rem;
+
+  /* Відступи та сітка */
+  --container-max-width: 69.375rem; /* 1110px */
+  --container-padding: clamp(1rem, 4vw, 1.5rem);
+  --gap-nav: clamp(1rem, 3vw, 2.625rem);
+  --gap-grid: 1.875rem;
+
+  /* Анімації */
+  --transition-base: 0.25s ease;
+}
+
+/* =========================================
+   2. Базові стилі та скидання (Reset)
+   ========================================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body.page {
+  margin: 0;
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-base);
+  line-height: 1.64;
+  color: var(--color-text-secondary);
+  background-color: var(--color-bg-main);
+  overflow-x: hidden;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* =========================================
+   3. Доступність (Клавіатурний фокус)
+   ========================================= */
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.button--primary:focus-visible,
+.mobile-nav__toggle:focus-visible {
+  outline-color: var(--color-text-primary);
+}
+
+.footer :focus-visible {
+  outline-color: var(--color-text-inverse);
+}
+
+/* =========================================
+   4. Загальні компоненти розкладки
+   ========================================= */
+.container {
+  width: 100%;
+  max-width: calc(var(--container-max-width) + var(--container-padding) * 2);
+  margin-inline: auto;
+  padding-inline: var(--container-padding);
+}
+
+.section-title {
+  margin: 0 0 clamp(1.5rem, 4vw, 3.125rem);
+  font-size: var(--font-size-h2);
+  font-weight: 500;
+  line-height: 1.2;
+  text-align: center;
+  color: var(--color-text-primary);
+}
+
+.section-text {
+  max-width: 33.75rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* =========================================
+   5. Секція "Про мене" (About)
+   ========================================= */
+.about {
+  padding-block: clamp(3.5rem, 8vw, 7rem) clamp(3rem, 7vw, 6.25rem);
+  background-color: var(--color-bg-main);
+}
+
+/* =========================================
+   6. Секція досягнень (Projects — CSS Grid)
+   ========================================= */
+.projects {
+  padding-block: clamp(3rem, 7vw, 6.25rem);
+  background-color: var(--color-accent);
+  color: var(--color-text-inverse);
+}
+
+.projects__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--gap-grid);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.project-card__icon {
+  flex-shrink: 0;
+}
+
+.project-card__count {
+  margin: 0 0 0.25rem;
+  font-size: var(--font-size-h3);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.project-card__label {
+  margin: 0;
+  line-height: 1.2;
+}
+
+/* =========================================
+   7. Секція "Як я працюю" (Process)
+   ========================================= */
+.process {
+  padding-block: clamp(3.5rem, 8vw, 6.25rem);
+  background-color: var(--color-bg-secondary);
+}
+
+.process__text {
+  margin-bottom: clamp(2rem, 5vw, 3.5625rem);
+}
+
+.process__media video {
+  margin-inline: auto;
+  border-radius: 4px;
+}
+
+/* =========================================
+   8. Підвал сайту (Footer)
+   ========================================= */
+.footer {
+  padding-block: clamp(2rem, 5vw, 3.125rem);
+  background-color: var(--color-accent);
+  color: var(--color-text-inverse);
+}
+
+.footer__author {
+  margin: 0 0 0.9375rem;
+  font-size: var(--font-size-h3);
+  font-weight: 500;
+}
+
+.footer__copyright {
+  margin: 0;
+  font-size: 0.8125rem;
+}
+
+/* =========================================
+   9. Медіазапити (Breakpoints — Mobile First)
+   ========================================= */
+
+/* Малі планшети та широкі смартфони (від 480px) */
+@media (min-width: 480px) {
+  .projects__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .project-card {
+    justify-content: flex-start;
+  }
+}
+
+/* Планшети (від 768px) */
+@media (min-width: 768px) {
+  .projects__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Десктопи та широкі екрани (від 1200px) */
+@media (min-width: 1200px) {
+  .projects__grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+/* =========================================
+   10. Доступність рухів (Reduced Motion)
+   ========================================= */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

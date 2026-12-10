@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Final Project — Figma Portfolio Layout</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./css/main.css">
+</head>
+<body class="page">
+
+  <!-- Site Header -->
+  <header class="header">
+    <div class="container header__inner">
+      
+      <!-- Mobile Navigation (up to 768px) -->
+      <details class="mobile-nav">
+        <summary class="mobile-nav__toggle">Menu</summary>
+        <ul class="mobile-nav__list">
+          <li><a href="#hero" class="nav__link nav__link--active">HOME</a></li>
+          <li><a href="#about" class="nav__link">ABOUT</a></li>
+          <li><a href="#projects" class="nav__link">WORKS</a></li>
+          <li><a href="#process" class="nav__link">PROCESS</a></li>
+          <li><a href="#contacts" class="nav__link">CONTACTS</a></li>
+        </ul>
+      </details>
+
+      <!-- Desktop Navigation (from 768px) -->
+      <nav class="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a href="#hero" class="nav__link nav__link--active">HOME</a>
+          </li>
+          <li class="nav__item">
+            <a href="#about" class="nav__link">ABOUT</a>
+          </li>
+          <li class="nav__item">
+            <a href="#projects" class="nav__link">WORKS</a>
+          </li>
+          <li class="nav__item">
+            <a href="#process" class="nav__link">PROCESS</a>
+          </li>
+          <li class="nav__item">
+            <a href="#contacts" class="nav__link">CONTACTS</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title">Design and Layout</h1>
+          <p class="hero__description">
+            Lorem Ipsum is a placeholder text commonly used in printing and 
+            web design. Lorem Ipsum has been the standard dummy text for Latin scripts since the 16th century.
+          </p>
+          <a href="#contacts" class="button button--primary">WRITE TO ME</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="container about__inner">
+        <h2 class="section-title about__title">About Me</h2>
+        <p class="section-text about__text">
+          Lorem Ipsum is a placeholder text commonly used in printing and web 
+          design. Lorem Ipsum has been the standard dummy text for Latin scripts 
+          since the 16th century.
+        </p>
+      </div>
+    </section>
+
+    <!-- Projects Statistics Section (CSS Grid) -->
+    <section class="projects" id="projects" aria-label="Project statistics">
+      <div class="container">
+        <ul class="projects__grid">
+          <li class="project-card">
+            <img src="images/project-icon.png" alt="" class="project-card__icon" width="50" height="50">
+            <div class="project-card__info">
+              <h3 class="project-card__count">40+</h3>
+              <p class="project-card__label">projects</p>
+            </div>
+          </li>
+          <li class="project-card">
+            <img src="images/project-icon.png" alt="" class="project-card__icon" width="50" height="50">
+            <div class="project-card__info">
+              <h3 class="project-card__count">40+</h3>
+              <p class="project-card__label">projects</p>
+            </div>
+          </li>
+          <li class="project-card">
+            <img src="images/project-icon.png" alt="" class="project-card__icon" width="50" height="50">
+            <div class="project-card__info">
+              <h3 class="project-card__count">40+</h3>
+              <p class="project-card__label">projects</p>
+            </div>
+          </li>
+          <li class="project-card">
+            <img src="images/project-icon.png" alt="" class="project-card__icon" width="50" height="50">
+            <div class="project-card__info">
+              <h3 class="project-card__count">40+</h3>
+              <p class="project-card__label">projects</p>
+            </div>
+          </li>
+          <li class="project-card">
+            <img src="images/project-icon.png" alt="" class="project-card__icon" width="50" height="50">
+            <div class="project-card__info">
+              <h3 class="project-card__count">40+</h3>
+              <p class="project-card__label">projects</p>
+            </div>
+          </li>
+          <li class="project-card">
+            <img src="images/project-icon.png" alt="" class="project-card__icon" width="50" height="50">
+            <div class="project-card__info">
+              <h3 class="project-card__count">40+</h3>
+              <p class="project-card__label">projects</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Work Process Section -->
+    <section class="process" id="process">
+      <div class="container process__inner">
+        <h2 class="section-title process__title">How I Work</h2>
+        <p class="section-text process__text">
+          Lorem Ipsum is a placeholder text commonly used in printing and web 
+          design. Lorem Ipsum has been the standard dummy text for Latin scripts 
+          since the 16th century.
+        </p>
+        <div class="process__media">
+          <video class="process__image" controls preload="metadata" width="640" poster="images/video-preview.png">
+            <source src="videoplayback.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="footer" id="contacts">
+    <div class="container footer__inner">
+      <div class="footer__info">
+        <h3 class="footer__author">Ostap Ivanenko</h3>
+        <p class="footer__copyright">© 2026. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
