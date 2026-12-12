@@ -1,8 +1,21 @@
-cat << 'EOF' > .gitignore
+# Залежності Node.js та пакети
 node_modules/
+
+# Логи помилок пакетних менеджерів
 npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Системні файли операційних систем (macOS та Windows)
 .DS_Store
 Thumbs.db
+Desktop.ini
+
+# Локальні налаштування редакторів коду (VS Code, WebStorm)
 .vscode/
 .idea/
-EOF
+
+# Тимчасові файли та кеш
+*.log
+*.tmp
