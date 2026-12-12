@@ -2,7 +2,7 @@
 
 Final web project for Module 1. The layout is built using Flexbox and CSS Grid with `gap`, and required component styles are organized into modular SCSS files.
 
-**Live Demo (GitHub Pages):** [View Website](https://github.io)
+**Live Demo (GitHub Pages):** [View Website](https://mailsvladimir7r-2.github.io/project12e-d/)
 
 ## Project Goal
 Create a semantic, accessible, and fully responsive portfolio website based on a Figma design layout using modern styling approaches (modular SCSS, BEM methodology, CSS Custom Properties) and Git version control.
